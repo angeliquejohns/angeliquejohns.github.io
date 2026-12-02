@@ -68,7 +68,6 @@ for (var i = 0; i < 50; i++) {
                     physikz.updatePosition(circles[i]);
                         game.checkCirclePosition(circles[i]);
                         }
-            }
         }
     
         /* 
