@@ -26,12 +26,11 @@ var circles = [];
 
         // TODO 2 : Create a function that draws a circle 
         function drawCircle() {
-            var circle = draw.randomCircleInArea(canvas, true, true, "pink", 2);
-            physikz.addRandomVelocity(circle, canvas, 5, 5);
-        view.addChild(circle);
-        circles.push(circle);
+            var circle = draw.randomCircleInArea(canvas, true, true, "#999", 2);
+physikz.addRandomVelocity(circle, canvas, 5, 5);
+view.addChild(circle);
+circles.push(circle);
         }
-
 
 
         // TODO 3 : Call the 
@@ -85,7 +84,7 @@ for (var i = 0; i < 50; i++) {
             }
             
             // TODO 6 : YOUR CODE STARTS HERE //////////////////////
-            if (circle.x < 0) {
+            else if (circle.x < 0) {
                     circle.x = canvas.width;
                     }
 
@@ -93,7 +92,7 @@ for (var i = 0; i < 50; i++) {
                         circle.y = canvas.height;
                         }
 
-                        if (circle.y > canvas.height) {
+                       else if (circle.y > canvas.height) {
                             circle.y = 0;
                             }
 
